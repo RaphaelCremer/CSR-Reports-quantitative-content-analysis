@@ -248,7 +248,7 @@ prepared_search_clusters = {    law_name: [
     for law_name, keywords in search_clusters.items()
 }
 
-# Suche in Texten
+# Search the reports
 
 print("\nSearch all reports across all SearchClusters...\n")
 
